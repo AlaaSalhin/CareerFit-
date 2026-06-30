@@ -139,15 +139,5 @@ careerfit-ai/
 
 This project demonstrates how AI can support recruitment and career analysis through semantic similarity, skill-based reasoning, simple evaluation, and clear reporting. It is practical, easy to explain, and aligned with business-facing AI use cases.
 
-## Future Improvements
 
-* PDF resume upload and parsing
-* real job posting ingestion
-* larger and more adaptive skill taxonomy
-* LLM-generated interview suggestions
-* stronger evaluation benchmarks
-* dashboard interface with Gradio or Streamlit
 
-## Author
-
-Portfolio project built to showcase semantic matching, business analytics, visualization, and recruiter-focused AI workflows.
